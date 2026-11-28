@@ -24,7 +24,7 @@ env:
   PROJECT_ID: mobility-payments-db
   REGION: europe-west4
   SERVICE_NAME: ai-initiatives
-  IMAGE_NAME: europe-west4-docker.pkg.dev/mobility-payments-db/cloud-run/ai-initiatives
+  IMAGE_NAME: europe-west4-docker.pkg.dev/mobility-payments-db/ai-initiatives/ai-initiatives
 
 jobs:
   lint-and-typecheck:
